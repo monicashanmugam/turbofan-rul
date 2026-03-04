@@ -1,0 +1,36 @@
+# Virtual environments
+test_env/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Model files
+*.h5
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Data (if large)
+*.csv
+*.txt
+processed_*/
+
+# Exclude model checkpoints
+models_pytorch/
